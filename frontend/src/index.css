@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+    margin: 0;
+    padding: 0;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 800;
+    color: #000000;
+  }
+}
+
+@layer components {
+  /* Neo-brutalism base components */
+  .btn-brutal {
+    @apply bg-black text-white font-heading font-bold px-6 py-3 border-3 border-black;
+    box-shadow: 4px 4px 0px #000;
+    transition: transform 0.1s, box-shadow 0.1s;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+  }
+
+  .btn-brutal:hover {
+    transform: translate(4px, 4px);
+    box-shadow: none;
+  }
+
+  .btn-brutal-outline {
+    @apply bg-white text-black font-heading font-bold px-6 py-3 border-3 border-black;
+    box-shadow: 4px 4px 0px #000;
+    transition: transform 0.1s, box-shadow 0.1s;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+  }
+
+  .btn-brutal-outline:hover {
+    transform: translate(4px, 4px);
+    box-shadow: none;
+  }
+
+  .card-brutal {
+    @apply bg-white border-3 border-black;
+    box-shadow: 6px 6px 0px #000;
+  }
+
+  .card-brutal:hover {
+    box-shadow: 8px 8px 0px #000;
+    transform: translate(-2px, -2px);
+    transition: transform 0.15s, box-shadow 0.15s;
+  }
+
+  .input-brutal {
+    @apply bg-white border-3 border-black px-4 py-3 font-body text-black w-full outline-none;
+    font-size: 16px;
+    transition: box-shadow 0.1s;
+  }
+
+  .input-brutal:focus {
+    box-shadow: 4px 4px 0px #000;
+  }
+
+  .tag-brutal {
+    @apply bg-yellow-300 border-2 border-black px-3 py-1 text-sm font-bold;
+    box-shadow: 2px 2px 0px #000;
+  }
+}
+
+/* Custom border utilities */
+.border-3 {
+  border-width: 3px;
+}
+
+.border-2 {
+  border-width: 2px;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border: 2px solid #000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #000;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Star rating */
+.star-filled {
+  color: #FBBF24;
+  fill: #FBBF24;
+}
+
+.star-empty {
+  color: #000;
+  fill: none;
+}
